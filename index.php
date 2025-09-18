@@ -307,7 +307,7 @@ if (!isset($_SESSION['posts'])) { $_SESSION['posts'] = [ ['authorName' => "Admin
                 <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Conecte-se.</h1>
                 <h1 style="font-size: 2.5rem; margin-bottom: 2rem;">Compartilhe. Descubra.</h1>
                 <a href="index.php?page=login" class="btn landing-btn">Entrar ou Criar Conta</a>
-                <p class="credits">Feito por: Vitor Rafael</p>
+
             </div>
             <?php break;
     }
